@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生词管理 · Nordic Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+      <!-- Logo -->
+      <div class="sidebar-logo">
+        <a href="index.html" class="sidebar-logo-link">
+          <div class="logo-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="5" width="14" height="12" rx="2" stroke="white" stroke-width="1.8"/>
+              <path d="M17 9h1.5a2.5 2.5 0 010 5H17" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M7 17v2" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M13 17v2" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M5 19h10" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="logo-text">Nordic Cafe</span>
+        </a>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="sidebar-nav">
+        <!-- MAIN Section -->
+        <div class="nav-section">
+          <div class="nav-section-title">MAIN</div>
+          <ul class="nav-list">
+            <li>
+              <a href="index.html" class="nav-item" data-page="welcome">
+                <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <rect x="2" y="2" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10" y="2" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="2" y="10" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10" y="10" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <span>欢迎首页</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item nav-dropdown-toggle" id="vocabToggle">
+                <span class="nav-item-text">词汇测试</span>
+                <svg class="nav-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <ul class="nav-dropdown" id="vocabDropdown">
+                <li><a href="#" class="nav-sub-item" data-page="vocab-7a">七年级上册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-7b">七年级下册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-8a">八年级上册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-8b">八年级下册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-9a">九年级上册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-9b">九年级下册</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <!-- LEARNING Section -->
+        <div class="nav-section">
+          <div class="nav-section-title">LEARNING</div>
+          <ul class="nav-list">
+            <li>
+              <a href="vocabulary.html" class="nav-item" data-page="vocabulary">
+                <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M2 3h5.5a2 2 0 012 2v10a1.5 1.5 0 00-1.5-1.5H2V3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 3h-5.5a2 2 0 00-2 2v10a1.5 1.5 0 011.5-1.5H16V3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>生词巩固</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item" data-page="progress">
+                <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M3 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M7 13V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M11 13V5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M15 13V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span>学习进度</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Bottom Settings -->
+      <div class="sidebar-bottom">
+        <a href="word-manage.html" class="nav-item active" data-page="word-manage">
+          <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <rect x="2" y="3" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M5 7h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M5 10h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>生词管理</span>
+        </a>
+        <a href="#" class="nav-item" data-page="settings">
+          <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12.22 2h-.44a2 2 0 00-2 2v.18a2 2 0 01-1 1.73l-.43.25a2 2 0 01-2 0l-.15-.08a2 2 0 00-2.73.73l-.22.38a2 2 0 00.73 2.73l.15.1a2 2 0 011 1.72v.51a2 2 0 01-1 1.74l-.15.09a2 2 0 00-.73 2.73l.22.38a2 2 0 002.73.73l.15-.08a2 2 0 012 0l.43.25a2 2 0 011 1.73V20a2 2 0 002 2h.44a2 2 0 002-2v-.18a2 2 0 011-1.73l.43-.25a2 2 0 012 0l.15.08a2 2 0 002.73-.73l.22-.39a2 2 0 00-.73-2.73l-.15-.08a2 2 0 01-1-1.74v-.5a2 2 0 011-1.74l.15-.09a2 2 0 00.73-2.73l-.22-.38a2 2 0 00-2.73-.73l-.15.08a2 2 0 01-2 0l-.43-.25a2 2 0 01-1-1.73V4a2 2 0 00-2-2z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <span>系统设置</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Overlay -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Main Content Area -->
+  <div class="main-wrapper">
+    <!-- Top Header -->
+    <header class="top-header">
+      <button class="hamburger" id="hamburgerBtn" aria-label="菜单">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="header-spacer"></div>
+      <div class="search-box">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <input type="text" placeholder="搜索生词..." class="search-input" id="searchInput">
+      </div>
+      <button class="avatar-btn" aria-label="用户">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <circle cx="11" cy="8" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M3.5 19c0-3.5 3.36-6 7.5-6s7.5 2.5 7.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content manage-content">
+      <!-- Tag -->
+      <div class="tag-line">
+        <span class="tag-label">WORD MANAGEMENT</span>
+        <div class="tag-line-bar"></div>
+      </div>
+
+      <!-- Page Title -->
+      <div class="page-title-section">
+        <h1 class="page-title">生词管理</h1>
+        <p class="page-subtitle">添加、编辑和管理你的生词库</p>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="manage-toolbar">
+        <div class="toolbar-left">
+          <select class="filter-select" id="manageGradeFilter">
+            <option value="all">全部年级</option>
+            <option value="七年级上册">七年级上册</option>
+            <option value="七年级下册">七年级下册</option>
+            <option value="八年级上册">八年级上册</option>
+            <option value="八年级下册">八年级下册</option>
+            <option value="九年级上册">九年级上册</option>
+            <option value="九年级下册">九年级下册</option>
+          </select>
+          <span class="word-count" id="wordCount">共 0 个生词</span>
+        </div>
+        <div class="toolbar-right">
+          <button class="btn-toolbar" id="addWordBtn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            添加生词
+          </button>
+          <button class="btn-toolbar btn-toolbar-outline" id="importBtn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M8 2v8M4 7l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 12v1a1 1 0 001 1h10a1 1 0 001-1v-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            批量导入
+          </button>
+          <button class="btn-toolbar btn-toolbar-outline" id="exportBtn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M8 10V2M4 5l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 12v1a1 1 0 001 1h10a1 1 0 001-1v-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            导出 JSON
+          </button>
+        </div>
+      </div>
+
+      <!-- Word Table -->
+      <div class="word-table-wrapper" id="wordTableWrapper">
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>单词</th>
+              <th>释义</th>
+              <th>例句</th>
+              <th>年级</th>
+              <th>难度</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="wordTableBody">
+            <!-- Rows populated by JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Empty State for table -->
+      <div class="manage-empty" id="manageEmpty" style="display:none;">
+        <p>暂无生词数据</p>
+        <p class="empty-hint">点击「添加生词」或「批量导入」开始</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal: Add / Edit Word -->
+  <div class="modal-overlay" id="wordModal" style="display:none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modalTitle">添加生词</h2>
+        <button class="modal-close" id="modalClose">&times;</button>
+      </div>
+      <form class="modal-form" id="wordForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">单词 <span class="required">*</span></label>
+            <input type="text" class="form-input" id="formWord" required placeholder="e.g. adventure">
+          </div>
+          <div class="form-group">
+            <label class="form-label">难度 <span class="required">*</span></label>
+            <select class="form-input form-select" id="formDifficulty" required>
+              <option value="1">1 - 简单</option>
+              <option value="2">2 - 中等</option>
+              <option value="3">3 - 困难</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">中文释义 <span class="required">*</span></label>
+          <input type="text" class="form-input" id="formMeaning" required placeholder="e.g. 冒险；奇遇">
+        </div>
+        <div class="form-group">
+          <label class="form-label">例句 <span class="required">*</span></label>
+          <input type="text" class="form-input" id="formSentence" required placeholder="用 _____ 标记空白位置">
+        </div>
+        <div class="form-group">
+          <label class="form-label">提示</label>
+          <input type="text" class="form-input" id="formHint" placeholder="e.g. a-d-v-e-n-t-u-r-e（首字母a，共9个字母）">
+        </div>
+        <div class="form-group">
+          <label class="form-label">变形词（逗号分隔）</label>
+          <input type="text" class="form-input" id="formVariants" placeholder="e.g. adventures, adventured, adventuring">
+        </div>
+        <div class="form-group">
+          <label class="form-label">年级册 <span class="required">*</span></label>
+          <select class="form-input form-select" id="formGrade" required>
+            <option value="七年级上册">七年级上册</option>
+            <option value="七年级下册">七年级下册</option>
+            <option value="八年级上册">八年级上册</option>
+            <option value="八年级下册">八年级下册</option>
+            <option value="九年级上册">九年级上册</option>
+            <option value="九年级下册">九年级下册</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-cancel" id="formCancel">取消</button>
+          <button type="submit" class="btn-save">保存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Import -->
+  <div class="modal-overlay" id="importModal" style="display:none;">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <h2 class="modal-title">批量导入生词</h2>
+        <button class="modal-close" id="importModalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <!-- Drop Zone -->
+        <div class="drop-zone" id="dropZone">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <path d="M20 6v18M12 16l8-8 8 8" stroke="#6b8f71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 28v4a2 2 0 002 2h24a2 2 0 002-2v-4" stroke="#6b8f71" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <p class="drop-text">拖拽 JSON 或 CSV 文件到此处</p>
+          <p class="drop-hint">或点击选择文件</p>
+          <input type="file" id="importFile" accept=".json,.csv" style="display:none;">
+        </div>
+
+        <!-- Import Preview -->
+        <div class="import-preview" id="importPreview" style="display:none;">
+          <h3 class="preview-title">预览导入数据 <span class="preview-count" id="previewCount"></span></h3>
+          <div class="preview-table-wrapper">
+            <table class="word-table preview-table">
+              <thead>
+                <tr>
+                  <th>单词</th>
+                  <th>释义</th>
+                  <th>年级</th>
+                  <th>难度</th>
+                </tr>
+              </thead>
+              <tbody id="previewBody"></tbody>
+            </table>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn-cancel" id="previewCancel">取消</button>
+            <button type="button" class="btn-save" id="previewConfirm">确认导入</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delete Confirm Modal -->
+  <div class="modal-overlay" id="deleteModal" style="display:none;">
+    <div class="modal-card modal-card-small">
+      <div class="modal-header">
+        <h2 class="modal-title">确认删除</h2>
+        <button class="modal-close" id="deleteModalClose">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="delete-msg">确定要删除单词 "<strong id="deleteWordName"></strong>" 吗？此操作无法撤销。</p>
+        <div class="form-actions">
+          <button type="button" class="btn-cancel" id="deleteCancel">取消</button>
+          <button type="button" class="btn-delete" id="deleteConfirm">删除</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="word-manage.js"></script>
+</body>
+</html>

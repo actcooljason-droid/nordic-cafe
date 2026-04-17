@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>生词巩固 · Nordic Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+      <!-- Logo -->
+      <div class="sidebar-logo">
+        <a href="index.html" class="sidebar-logo-link">
+          <div class="logo-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="5" width="14" height="12" rx="2" stroke="white" stroke-width="1.8"/>
+              <path d="M17 9h1.5a2.5 2.5 0 010 5H17" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M7 17v2" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M13 17v2" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M5 19h10" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="logo-text">Nordic Cafe</span>
+        </a>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="sidebar-nav">
+        <!-- MAIN Section -->
+        <div class="nav-section">
+          <div class="nav-section-title">MAIN</div>
+          <ul class="nav-list">
+            <li>
+              <a href="index.html" class="nav-item" data-page="welcome">
+                <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <rect x="2" y="2" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10" y="2" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="2" y="10" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                  <rect x="10" y="10" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <span>欢迎首页</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item nav-dropdown-toggle" id="vocabToggle">
+                <span class="nav-item-text">词汇测试</span>
+                <svg class="nav-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <ul class="nav-dropdown" id="vocabDropdown">
+                <li><a href="#" class="nav-sub-item" data-page="vocab-7a">七年级上册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-7b">七年级下册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-8a">八年级上册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-8b">八年级下册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-9a">九年级上册</a></li>
+                <li><a href="#" class="nav-sub-item" data-page="vocab-9b">九年级下册</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <!-- LEARNING Section -->
+        <div class="nav-section">
+          <div class="nav-section-title">LEARNING</div>
+          <ul class="nav-list">
+            <li>
+              <a href="vocabulary.html" class="nav-item active" data-page="vocabulary">
+                <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M2 3h5.5a2 2 0 012 2v10a1.5 1.5 0 00-1.5-1.5H2V3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 3h-5.5a2 2 0 00-2 2v10a1.5 1.5 0 011.5-1.5H16V3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>生词巩固</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-item" data-page="progress">
+                <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M3 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M7 13V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M11 13V5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M15 13V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span>学习进度</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Bottom Settings -->
+      <div class="sidebar-bottom">
+        <a href="word-manage.html" class="nav-item" data-page="word-manage">
+          <svg class="nav-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <rect x="2" y="3" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M5 7h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M5 10h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>生词管理</span>
+        </a>
+        <a href="#" class="nav-item" data-page="settings">
+          <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12.22 2h-.44a2 2 0 00-2 2v.18a2 2 0 01-1 1.73l-.43.25a2 2 0 01-2 0l-.15-.08a2 2 0 00-2.73.73l-.22.38a2 2 0 00.73 2.73l.15.1a2 2 0 011 1.72v.51a2 2 0 01-1 1.74l-.15.09a2 2 0 00-.73 2.73l.22.38a2 2 0 002.73.73l.15-.08a2 2 0 012 0l.43.25a2 2 0 011 1.73V20a2 2 0 002 2h.44a2 2 0 002-2v-.18a2 2 0 011-1.73l.43-.25a2 2 0 012 0l.15.08a2 2 0 002.73-.73l.22-.39a2 2 0 00-.73-2.73l-.15-.08a2 2 0 01-1-1.74v-.5a2 2 0 011-1.74l.15-.09a2 2 0 00.73-2.73l-.22-.38a2 2 0 00-2.73-.73l-.15.08a2 2 0 01-2 0l-.43-.25a2 2 0 01-1-1.73V4a2 2 0 00-2-2z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <span>系统设置</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Overlay -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Main Content Area -->
+  <div class="main-wrapper">
+    <!-- Top Header -->
+    <header class="top-header">
+      <button class="hamburger" id="hamburgerBtn" aria-label="菜单">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="header-spacer"></div>
+      <div class="search-box">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <input type="text" placeholder="搜索词汇..." class="search-input">
+      </div>
+      <button class="avatar-btn" aria-label="用户">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <circle cx="11" cy="8" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M3.5 19c0-3.5 3.36-6 7.5-6s7.5 2.5 7.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content vocab-content">
+      <!-- Tag -->
+      <div class="tag-line">
+        <span class="tag-label">VOCABULARY PRACTICE</span>
+        <div class="tag-line-bar"></div>
+      </div>
+
+      <!-- Page Title -->
+      <div class="page-title-section">
+        <h1 class="page-title">生词巩固练习</h1>
+        <p class="page-subtitle">填入正确的单词，巩固你的词汇记忆</p>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="vocab-filter-bar">
+        <label class="filter-label">选择年级册：</label>
+        <select class="filter-select" id="gradeFilter">
+          <option value="all">全部年级</option>
+          <option value="七年级上册">七年级上册</option>
+          <option value="七年级下册">七年级下册</option>
+          <option value="八年级上册">八年级上册</option>
+          <option value="八年级下册">八年级下册</option>
+          <option value="九年级上册">九年级上册</option>
+          <option value="九年级下册">九年级下册</option>
+        </select>
+        <button class="btn-start" id="startBtn">开始练习</button>
+        <button class="btn-restart" id="restartBtn" style="display:none;">重新开始</button>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="vocab-progress" id="vocabProgress" style="display:none;">
+        <div class="progress-info">
+          <span class="progress-text" id="progressText">第 1 题 / 共 10 题</span>
+          <span class="progress-accuracy" id="progressAccuracy">正确率：0%</span>
+        </div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="progressBarFill" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- Quiz Card -->
+      <div class="vocab-card" id="vocabCard" style="display:none;">
+        <div class="vocab-card-inner">
+          <!-- Difficulty Badge -->
+          <div class="vocab-difficulty" id="vocabDifficulty">
+            <span class="difficulty-dot"></span>
+            <span class="difficulty-text">难度 1</span>
+          </div>
+
+          <!-- Grade Badge -->
+          <div class="vocab-grade" id="vocabGrade">七年级上册</div>
+
+          <!-- Chinese Meaning -->
+          <div class="vocab-meaning">
+            <div class="meaning-label">中文释义</div>
+            <div class="meaning-text" id="meaningText">冒险；奇遇</div>
+          </div>
+
+          <!-- Sentence -->
+          <div class="vocab-sentence">
+            <div class="sentence-label">填写例句中缺少的单词</div>
+            <div class="sentence-text" id="sentenceText">Life is full of _____, and we should embrace every challenge.</div>
+          </div>
+
+          <!-- Input Area -->
+          <div class="vocab-input-area">
+            <input type="text" class="vocab-input" id="vocabInput" placeholder="输入单词..." autocomplete="off" spellcheck="false">
+            <button class="btn-submit" id="submitBtn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Feedback -->
+          <div class="vocab-feedback" id="vocabFeedback"></div>
+
+          <!-- Hint Area -->
+          <div class="vocab-hint-area">
+            <button class="btn-hint" id="hintBtn">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M6.5 6a1.5 1.5 0 013 0c0 1-1.5 1-1.5 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="8" cy="11.5" r="0.5" fill="currentColor"/>
+              </svg>
+              提示
+            </button>
+            <div class="hint-text" id="hintText"></div>
+          </div>
+
+          <!-- Next Button -->
+          <button class="btn-next" id="nextBtn" style="display:none;">下一题 →</button>
+        </div>
+      </div>
+
+      <!-- Summary Card -->
+      <div class="vocab-summary" id="vocabSummary" style="display:none;">
+        <div class="summary-inner">
+          <div class="summary-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="20" stroke="#6b8f71" stroke-width="2.5"/>
+              <path d="M15 24l6 6 12-12" stroke="#6b8f71" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h2 class="summary-title">练习完成！</h2>
+          <div class="summary-stats">
+            <div class="stat-item">
+              <div class="stat-value" id="summaryTotal">0</div>
+              <div class="stat-label">总题数</div>
+            </div>
+            <div class="stat-item stat-correct">
+              <div class="stat-value" id="summaryCorrect">0</div>
+              <div class="stat-label">答对</div>
+            </div>
+            <div class="stat-item stat-wrong">
+              <div class="stat-value" id="summaryWrong">0</div>
+              <div class="stat-label">答错</div>
+            </div>
+            <div class="stat-item stat-accuracy">
+              <div class="stat-value" id="summaryAccuracy">0%</div>
+              <div class="stat-label">正确率</div>
+            </div>
+          </div>
+          <!-- Wrong Words Review -->
+          <div class="summary-wrong-list" id="summaryWrongList" style="display:none;">
+            <h3 class="wrong-list-title">需要加强的单词</h3>
+            <ul class="wrong-words" id="wrongWords"></ul>
+          </div>
+          <button class="btn-start btn-retry" id="retryBtn">再来一次</button>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div class="vocab-empty" id="vocabEmpty">
+        <div class="empty-icon">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+            <path d="M8 12h20a4 4 0 014 4v32a3 3 0 00-3-3H8V12z" stroke="#d4d0c8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M56 12H36a4 4 0 00-4 4v32a3 3 0 013-3h21V12z" stroke="#d4d0c8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p class="empty-text">选择年级册后点击「开始练习」</p>
+        <p class="empty-hint">每次练习将随机抽取该范围内的生词</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="vocabulary.js"></script>
+</body>
+</html>

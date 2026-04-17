@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "word": "geography",
+    "meaning": "地理（学）",
+    "sentence": "We have a _____ lesson on Tuesday afternoon.",
+    "hint": "g开头，共9个字母，注意中间的-eo-拼写",
+    "variants": ["geographical", "geographer"],
+    "grade": "七年级上册",
+    "difficulty": 1
+  },
+  {
+    "id": 2,
+    "word": "favourite",
+    "meaning": "最喜爱的",
+    "sentence": "Basketball is my _____ sport.",
+    "hint": "f开头，共9个字母，注意英式拼写有-ou-",
+    "variants": ["favorite", "favourites", "favorites"],
+    "grade": "七年级上册",
+    "difficulty": 1
+  },
+  {
+    "id": 3,
+    "word": "healthy",
+    "meaning": "健康的",
+    "sentence": "Eating fruit and vegetables is _____.",
+    "hint": "h开头，共7个字母，health的形容词形式",
+    "variants": ["healthier", "healthiest", "healthily", "health", "unhealthy"],
+    "grade": "七年级上册",
+    "difficulty": 1
+  },
+  {
+    "id": 4,
+    "word": "different",
+    "meaning": "不同的",
+    "sentence": "We come from _____ countries but we are good friends.",
+    "hint": "d开头，共9个字母，注意双f",
+    "variants": ["differently", "difference", "differences"],
+    "grade": "七年级上册",
+    "difficulty": 1
+  },
+  {
+    "id": 5,
+    "word": "beautiful",
+    "meaning": "美丽的",
+    "sentence": "My hometown is a small but _____ city.",
+    "hint": "b开头，共9个字母，注意-eau-的拼写",
+    "variants": ["beautifully", "beauty"],
+    "grade": "七年级上册",
+    "difficulty": 1
+  },
+  {
+    "id": 6,
+    "word": "traditional",
+    "meaning": "传统的",
+    "sentence": "Dragon Boat Festival is a _____ Chinese festival.",
+    "hint": "t开头，共11个字母，tradition的形容词形式",
+    "variants": ["traditionally", "tradition", "traditions"],
+    "grade": "七年级下册",
+    "difficulty": 1
+  },
+  {
+    "id": 7,
+    "word": "especially",
+    "meaning": "尤其；特别",
+    "sentence": "I love animals, _____ pandas.",
+    "hint": "e开头，共10个字母，注意与specially区分",
+    "variants": ["especial", "special"],
+    "grade": "七年级下册",
+    "difficulty": 1
+  },
+  {
+    "id": 8,
+    "word": "forward",
+    "meaning": "向前；期待",
+    "sentence": "I'm looking _____ to the school trip.",
+    "hint": "f开头，共7个字母，常与look搭配",
+    "variants": ["forwards"],
+    "grade": "七年级下册",
+    "difficulty": 1
+  },
+  {
+    "id": 9,
+    "word": "comfortable",
+    "meaning": "舒适的",
+    "sentence": "The new classroom is very _____.",
+    "hint": "c开头，共11个字母，comfort加-able后缀",
+    "variants": ["comfortably", "comfort", "uncomfortable", "uncomfortably"],
+    "grade": "七年级下册",
+    "difficulty": 1
+  },
+  {
+    "id": 10,
+    "word": "experience",
+    "meaning": "经历；经验",
+    "sentence": "Visiting the Great Wall was an amazing _____.",
+    "hint": "e开头，共10个字母，注意-ience结尾",
+    "variants": ["experiences", "experienced", "experiencing"],
+    "grade": "七年级下册",
+    "difficulty": 1
+  },
+  {
+    "id": 11,
+    "word": "pronunciation",
+    "meaning": "发音",
+    "sentence": "Your _____ has improved a lot this term.",
+    "hint": "p开头，共13个字母，注意与pronounce拼写差异很大",
+    "variants": ["pronounce", "pronounced", "pronouncing"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 12,
+    "word": "suggestion",
+    "meaning": "建议",
+    "sentence": "Can you give me some _____ on learning English?",
+    "hint": "s开头，共10个字母，suggest的名词形式，注意-tion",
+    "variants": ["suggestions", "suggest", "suggested", "suggesting"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 13,
+    "word": "vocabulary",
+    "meaning": "词汇",
+    "sentence": "Reading helps you build your _____.",
+    "hint": "v开头，共10个字母，注意-cab-在中间",
+    "variants": ["vocabularies"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 14,
+    "word": "grammar",
+    "meaning": "语法",
+    "sentence": "English _____ is not easy to learn.",
+    "hint": "g开头，共7个字母，注意双m和-ar结尾",
+    "variants": ["grammatical"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 15,
+    "word": "competition",
+    "meaning": "比赛；竞赛",
+    "sentence": "She won first prize in the speaking _____.",
+    "hint": "c开头，共11个字母，compete的名词形式",
+    "variants": ["competitions", "compete", "competed", "competing", "competitive", "competitor"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 16,
+    "word": "population",
+    "meaning": "人口",
+    "sentence": "What's the _____ of your city?",
+    "hint": "p开头，共10个字母，注意-pu-在中间",
+    "variants": ["populations", "populate", "populated"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 17,
+    "word": "environment",
+    "meaning": "环境",
+    "sentence": "We must protect the _____ for future generations.",
+    "hint": "e开头，共11个字母，注意-ron-在中间",
+    "variants": ["environments", "environmental", "environmentally"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 18,
+    "word": "pollution",
+    "meaning": "污染",
+    "sentence": "Air _____ is getting worse in big cities.",
+    "hint": "p开头，共9个字母，pollute的名词形式",
+    "variants": ["pollute", "polluted", "polluting", "pollutant"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 19,
+    "word": "recycle",
+    "meaning": "回收利用",
+    "sentence": "We should _____ paper and plastic bottles.",
+    "hint": "r开头，共7个字母，re-加cycle",
+    "variants": ["recycles", "recycled", "recycling", "recyclable"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 20,
+    "word": "electricity",
+    "meaning": "电",
+    "sentence": "Don't waste _____; turn off the lights when you leave.",
+    "hint": "e开头，共11个字母，注意-tricity结尾",
+    "variants": ["electric", "electrical", "electrically", "electrician"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 21,
+    "word": "temperature",
+    "meaning": "温度",
+    "sentence": "The _____ will drop to minus ten tonight.",
+    "hint": "t开头，共11个字母，注意-per-在中间",
+    "variants": ["temperatures"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 22,
+    "word": "satellite",
+    "meaning": "卫星",
+    "sentence": "China has sent many _____ into space.",
+    "hint": "s开头，共9个字母，注意-elli-在中间",
+    "variants": ["satellites"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 23,
+    "word": "encourage",
+    "meaning": "鼓励",
+    "sentence": "Our teacher always _____ us to speak English bravely.",
+    "hint": "e开头，共9个字母，en-加courage",
+    "variants": ["encourages", "encouraged", "encouraging", "encouragement"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 24,
+    "word": "magazine",
+    "meaning": "杂志",
+    "sentence": "There are many English _____ in the school library.",
+    "hint": "m开头，共8个字母，注意-zine结尾",
+    "variants": ["magazines"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 25,
+    "word": "introduce",
+    "meaning": "介绍；引入",
+    "sentence": "Let me _____ my new classmate to you.",
+    "hint": "i开头，共9个字母，注意-duce结尾",
+    "variants": ["introduces", "introduced", "introducing", "introduction"],
+    "grade": "八年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 26,
+    "word": "refuse",
+    "meaning": "拒绝",
+    "sentence": "She _____ to accept the invitation politely.",
+    "hint": "r开头，共6个字母，注意与excuse区分",
+    "variants": ["refuses", "refused", "refusing", "refusal"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 27,
+    "word": "mention",
+    "meaning": "提到；说起",
+    "sentence": "He didn't _____ the problem during the meeting.",
+    "hint": "m开头，共7个字母，注意-tion结尾",
+    "variants": ["mentions", "mentioned", "mentioning"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 28,
+    "word": "whether",
+    "meaning": "是否",
+    "sentence": "I don't know _____ he will come or not.",
+    "hint": "w开头，共7个字母，注意与weather（天气）区分",
+    "variants": [],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 29,
+    "word": "suggest",
+    "meaning": "建议；暗示",
+    "sentence": "I _____ that we walk to school together.",
+    "hint": "s开头，共7个字母，注意双g...不，只有一个g",
+    "variants": ["suggests", "suggested", "suggesting", "suggestion"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 30,
+    "word": "communication",
+    "meaning": "交流；沟通",
+    "sentence": "Good _____ is very important in our daily life.",
+    "hint": "c开头，共13个字母，communicate的名词形式",
+    "variants": ["communications", "communicate", "communicated", "communicating"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 31,
+    "word": "separate",
+    "meaning": "单独的；分离",
+    "sentence": "Please put the waste in _____ bags.",
+    "hint": "s开头，共8个字母，注意中间是-par-不是-per-",
+    "variants": ["separates", "separated", "separating", "separation", "separately"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 32,
+    "word": "warn",
+    "meaning": "警告；提醒",
+    "sentence": "The teacher _____ us not to swim in the river.",
+    "hint": "w开头，共4个字母，注意与warm（温暖）区分",
+    "variants": ["warns", "warned", "warning", "warnings"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 33,
+    "word": "influence",
+    "meaning": "影响",
+    "sentence": "Parents have a great _____ on their children.",
+    "hint": "i开头，共9个字母，注意-ence结尾",
+    "variants": ["influences", "influenced", "influencing", "influential"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 34,
+    "word": "translate",
+    "meaning": "翻译",
+    "sentence": "Can you _____ this sentence into Chinese?",
+    "hint": "t开头，共9个字母，注意-late结尾",
+    "variants": ["translates", "translated", "translating", "translation", "translator"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 35,
+    "word": "promise",
+    "meaning": "承诺；答应",
+    "sentence": "I _____ to finish my homework before dinner.",
+    "hint": "p开头，共7个字母，注意-mise结尾",
+    "variants": ["promises", "promised", "promising"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 36,
+    "word": "imagine",
+    "meaning": "想象",
+    "sentence": "Can you _____ what life will be like in 50 years?",
+    "hint": "i开头，共7个字母，名词形式为imagination",
+    "variants": ["imagines", "imagined", "imagining", "imagination", "imaginary"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 37,
+    "word": "proud",
+    "meaning": "自豪的；骄傲的",
+    "sentence": "We are very _____ of our country.",
+    "hint": "p开头，共5个字母，常与of搭配",
+    "variants": ["proudly", "pride"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 38,
+    "word": "purpose",
+    "meaning": "目的；意图",
+    "sentence": "The _____ of this activity is to improve teamwork.",
+    "hint": "p开头，共7个字母，注意-pose结尾",
+    "variants": ["purposes", "purposeful", "purposely"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 39,
+    "word": "knowledge",
+    "meaning": "知识；学问",
+    "sentence": "Reading is a good way to increase your _____.",
+    "hint": "k开头但k不发音，共9个字母",
+    "variants": ["knowledgeable"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 40,
+    "word": "attention",
+    "meaning": "注意；注意力",
+    "sentence": "Please pay _____ to the teacher in class.",
+    "hint": "a开头，共9个字母，attend的名词形式变化大",
+    "variants": ["attentions", "attentive", "attentively"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 41,
+    "word": "disappear",
+    "meaning": "消失",
+    "sentence": "Many wild animals are _____ing because of pollution.",
+    "hint": "d开头，共9个字母，dis-加appear，注意只有一个p",
+    "variants": ["disappears", "disappeared", "disappearing", "disappearance"],
+    "grade": "八年级下册",
+    "difficulty": 2
+  },
+  {
+    "id": 42,
+    "word": "discussion",
+    "meaning": "讨论",
+    "sentence": "After a long _____, we agreed on the plan.",
+    "hint": "d开头，共10个字母，discuss的名词形式，注意双s",
+    "variants": ["discussions", "discuss", "discussed", "discussing"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 43,
+    "word": "ancient",
+    "meaning": "古代的；古老的",
+    "sentence": "China has a long and _____ history.",
+    "hint": "a开头，共7个字母，注意-cie-在中间",
+    "variants": [],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 44,
+    "word": "wonder",
+    "meaning": "奇迹；想知道",
+    "sentence": "The Great Wall is one of the _____ of the world.",
+    "hint": "w开头，共6个字母，既是名词也是动词",
+    "variants": ["wonders", "wondered", "wondering", "wonderful", "wonderfully"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 45,
+    "word": "natural",
+    "meaning": "自然的；天然的",
+    "sentence": "The Grand Canyon is a _____ wonder of the world.",
+    "hint": "n开头，共7个字母，nature的形容词形式",
+    "variants": ["naturally", "nature", "unnatural"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 46,
+    "word": "remain",
+    "meaning": "逗留；保持；剩余",
+    "sentence": "Please _____ in your seats until the bell rings.",
+    "hint": "r开头，共6个字母，注意-main结尾",
+    "variants": ["remains", "remained", "remaining", "remainder"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 47,
+    "word": "celebration",
+    "meaning": "庆祝活动",
+    "sentence": "There was a big _____ on National Day.",
+    "hint": "c开头，共11个字母，celebrate的名词形式",
+    "variants": ["celebrations", "celebrate", "celebrated", "celebrating"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 48,
+    "word": "pioneer",
+    "meaning": "先锋；开拓者",
+    "sentence": "He was a _____ in the field of computer science.",
+    "hint": "p开头，共7个字母，注意-eer结尾",
+    "variants": ["pioneers", "pioneering"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 49,
+    "word": "operate",
+    "meaning": "做手术；操作",
+    "sentence": "The doctor had to _____ on the patient immediately.",
+    "hint": "o开头，共7个字母，名词形式是operation",
+    "variants": ["operates", "operated", "operating", "operation", "operator"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 50,
+    "word": "invention",
+    "meaning": "发明；创造",
+    "sentence": "Printing is one of the great _____ of ancient China.",
+    "hint": "i开头，共9个字母，invent的名词形式",
+    "variants": ["inventions", "invent", "invented", "inventing", "inventor", "inventive"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 51,
+    "word": "advantage",
+    "meaning": "优点；有利条件",
+    "sentence": "The _____ of e-books is that they are easy to carry.",
+    "hint": "a开头，共9个字母，反义词加dis-前缀",
+    "variants": ["advantages", "advantageous", "disadvantage", "disadvantages"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 52,
+    "word": "connection",
+    "meaning": "联系；连接",
+    "sentence": "There is a close _____ between health and exercise.",
+    "hint": "c开头，共10个字母，connect的名词形式，注意双n",
+    "variants": ["connections", "connect", "connected", "connecting"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 53,
+    "word": "perhaps",
+    "meaning": "也许；可能",
+    "sentence": "_____ we should ask the teacher for help.",
+    "hint": "p开头，共7个字母，注意-haps结尾",
+    "variants": [],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 54,
+    "word": "attend",
+    "meaning": "出席；参加",
+    "sentence": "All students must _____ the morning meeting.",
+    "hint": "a开头，共6个字母，注意双t",
+    "variants": ["attends", "attended", "attending", "attendance"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 55,
+    "word": "influence",
+    "meaning": "影响",
+    "sentence": "The Internet has a big _____ on teenagers.",
+    "hint": "i开头，共9个字母，注意-ence结尾",
+    "variants": ["influences", "influenced", "influencing", "influential"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 56,
+    "word": "society",
+    "meaning": "社会",
+    "sentence": "Education plays an important role in _____.",
+    "hint": "s开头，共7个字母，注意-iety结尾",
+    "variants": ["societies", "social", "socially"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 57,
+    "word": "trade",
+    "meaning": "贸易；交易",
+    "sentence": "China has _____ relations with many countries.",
+    "hint": "t开头，共5个字母，既是名词也是动词",
+    "variants": ["trades", "traded", "trading", "trader"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 58,
+    "word": "exhibition",
+    "meaning": "展览",
+    "sentence": "There is a painting _____ at the museum this week.",
+    "hint": "e开头，共10个字母，exhibit的名词形式",
+    "variants": ["exhibitions", "exhibit", "exhibited", "exhibiting"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 59,
+    "word": "experiment",
+    "meaning": "实验",
+    "sentence": "We did an interesting _____ in the science lab today.",
+    "hint": "e开头，共10个字母，注意-peri-在中间",
+    "variants": ["experiments", "experimented", "experimenting", "experimental"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 60,
+    "word": "ordinary",
+    "meaning": "普通的；平凡的",
+    "sentence": "He's just an _____ student with extraordinary dreams.",
+    "hint": "o开头，共8个字母，反义词是extraordinary",
+    "variants": ["ordinarily", "extraordinary"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 61,
+    "word": "achievement",
+    "meaning": "成就；成绩",
+    "sentence": "Landing on the moon was a great _____.",
+    "hint": "a开头，共11个字母，achieve的名词形式",
+    "variants": ["achievements", "achieve", "achieved", "achieving", "achiever"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 62,
+    "word": "development",
+    "meaning": "发展；开发",
+    "sentence": "The rapid _____ of technology changes our lives.",
+    "hint": "d开头，共11个字母，develop的名词形式",
+    "variants": ["developments", "develop", "developed", "developing", "developer"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 63,
+    "word": "government",
+    "meaning": "政府",
+    "sentence": "The _____ is building more schools in the countryside.",
+    "hint": "g开头，共10个字母，govern的名词形式，注意中间的-ern-",
+    "variants": ["governments", "govern", "governor"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 64,
+    "word": "education",
+    "meaning": "教育",
+    "sentence": "_____ is the key to the future of a country.",
+    "hint": "e开头，共9个字母，educate的名词形式",
+    "variants": ["educate", "educated", "educating", "educational", "educator"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 65,
+    "word": "opportunity",
+    "meaning": "机会",
+    "sentence": "Don't miss this _____ to study abroad.",
+    "hint": "o开头，共11个字母，注意双p",
+    "variants": ["opportunities"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 66,
+    "word": "responsible",
+    "meaning": "负责任的",
+    "sentence": "Everyone is _____ for keeping the environment clean.",
+    "hint": "r开头，共11个字母，常与for搭配",
+    "variants": ["responsibly", "responsibility", "responsibilities", "irresponsible"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 67,
+    "word": "photograph",
+    "meaning": "照片",
+    "sentence": "He took a _____ of the sunset on the beach.",
+    "hint": "p开头，共10个字母，注意-ph发/f/音",
+    "variants": ["photographs", "photographer", "photography", "photographic"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 68,
+    "word": "entertainment",
+    "meaning": "娱乐",
+    "sentence": "TV is a popular form of _____ for many families.",
+    "hint": "e开头，共13个字母，entertain的名词形式",
+    "variants": ["entertain", "entertained", "entertaining", "entertainer"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 69,
+    "word": "recommend",
+    "meaning": "推荐",
+    "sentence": "I _____ this book to all English learners.",
+    "hint": "r开头，共9个字母，注意一个c和双m",
+    "variants": ["recommends", "recommended", "recommending", "recommendation"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 70,
+    "word": "treasure",
+    "meaning": "宝藏；珍宝",
+    "sentence": "The story is about pirates looking for hidden _____.",
+    "hint": "t开头，共8个字母，注意-ea-发音",
+    "variants": ["treasures", "treasured"],
+    "grade": "九年级上册",
+    "difficulty": 2
+  },
+  {
+    "id": 71,
+    "word": "behaviour",
+    "meaning": "行为；举止",
+    "sentence": "His _____ in class has improved this term.",
+    "hint": "b开头，共9个字母，注意英式拼写有-ou-",
+    "variants": ["behaviours", "behavior", "behaviors", "behave", "behaved"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 72,
+    "word": "performance",
+    "meaning": "表演；表现",
+    "sentence": "The students gave a wonderful _____ at the show.",
+    "hint": "p开头，共11个字母，perform的名词形式",
+    "variants": ["performances", "perform", "performed", "performing", "performer"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 73,
+    "word": "atmosphere",
+    "meaning": "氛围；大气层",
+    "sentence": "The _____ of the classroom was warm and friendly.",
+    "hint": "a开头，共10个字母，注意-sphere结尾",
+    "variants": ["atmospheres", "atmospheric"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 74,
+    "word": "audience",
+    "meaning": "观众；听众",
+    "sentence": "The _____ clapped loudly after the speech.",
+    "hint": "a开头，共8个字母，注意-ience结尾",
+    "variants": ["audiences"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 75,
+    "word": "generation",
+    "meaning": "一代人；世代",
+    "sentence": "The older _____ lived a very different life from us.",
+    "hint": "g开头，共10个字母，generate的名词形式",
+    "variants": ["generations"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 76,
+    "word": "volunteer",
+    "meaning": "志愿者；自愿做",
+    "sentence": "Many students work as _____ in the community.",
+    "hint": "v开头，共9个字母，注意-eer结尾",
+    "variants": ["volunteers", "volunteered", "volunteering", "voluntary"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 77,
+    "word": "ceremony",
+    "meaning": "典礼；仪式",
+    "sentence": "The school held a graduation _____ last Friday.",
+    "hint": "c开头，共8个字母，注意-mony结尾",
+    "variants": ["ceremonies", "ceremonial"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 78,
+    "word": "recognize",
+    "meaning": "认出；辨认",
+    "sentence": "I could hardly _____ him after ten years.",
+    "hint": "r开头，共9个字母，注意-ize结尾",
+    "variants": ["recognizes", "recognized", "recognizing", "recognition"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 79,
+    "word": "communicate",
+    "meaning": "沟通；交流",
+    "sentence": "The Internet makes it easy to _____ with people abroad.",
+    "hint": "c开头，共11个字母，注意双m",
+    "variants": ["communicates", "communicated", "communicating", "communication"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 80,
+    "word": "technology",
+    "meaning": "技术；工艺",
+    "sentence": "Modern _____ has changed the way we learn.",
+    "hint": "t开头，共10个字母，注意-ch-发/k/音",
+    "variants": ["technologies", "technological"],
+    "grade": "九年级上册",
+    "difficulty": 3
+  },
+  {
+    "id": 81,
+    "word": "expect",
+    "meaning": "期待；预料",
+    "sentence": "I _____ to get good results in the exam.",
+    "hint": "e开头，共6个字母，注意与except（除了）区分",
+    "variants": ["expects", "expected", "expecting", "expectation", "unexpected"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 82,
+    "word": "succeed",
+    "meaning": "成功",
+    "sentence": "If you keep trying, you will _____ one day.",
+    "hint": "s开头，共7个字母，注意双c和双e",
+    "variants": ["succeeds", "succeeded", "succeeding", "success", "successful", "successfully"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 83,
+    "word": "immediately",
+    "meaning": "立刻；马上",
+    "sentence": "Please come to the office _____.",
+    "hint": "i开头，共11个字母，注意双m",
+    "variants": ["immediate"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 84,
+    "word": "independent",
+    "meaning": "独立的",
+    "sentence": "Teenagers should learn to be more _____.",
+    "hint": "i开头，共11个字母，注意-ent结尾不是-ant",
+    "variants": ["independently", "independence"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 85,
+    "word": "necessary",
+    "meaning": "必要的；必需的",
+    "sentence": "It is _____ to review what you learned after class.",
+    "hint": "n开头，共9个字母，一个c两个s",
+    "variants": ["necessarily", "necessity", "unnecessary"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 86,
+    "word": "appreciate",
+    "meaning": "感激；欣赏",
+    "sentence": "I really _____ your help with my English.",
+    "hint": "a开头，共10个字母，注意双p",
+    "variants": ["appreciates", "appreciated", "appreciating", "appreciation"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 87,
+    "word": "determine",
+    "meaning": "决定；查明",
+    "sentence": "Your effort will _____ your future.",
+    "hint": "d开头，共9个字母，注意-mine结尾",
+    "variants": ["determines", "determined", "determining", "determination"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 88,
+    "word": "consequence",
+    "meaning": "结果；后果",
+    "sentence": "Think about the _____ before you make a decision.",
+    "hint": "c开头，共11个字母，注意-quence结尾",
+    "variants": ["consequences", "consequently", "consequent"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 89,
+    "word": "guarantee",
+    "meaning": "保证；担保",
+    "sentence": "Hard work doesn't _____ success, but it helps a lot.",
+    "hint": "g开头，共9个字母，注意gu-开头和双e结尾",
+    "variants": ["guarantees", "guaranteed", "guaranteeing"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 90,
+    "word": "embarrass",
+    "meaning": "使尴尬；使窘迫",
+    "sentence": "Don't _____ him in front of his classmates.",
+    "hint": "e开头，共9个字母，注意双r和双s",
+    "variants": ["embarrasses", "embarrassed", "embarrassing", "embarrassment"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 91,
+    "word": "phenomenon",
+    "meaning": "现象",
+    "sentence": "The Northern Lights is an amazing natural _____.",
+    "hint": "p开头，共10个字母，复数形式是phenomena",
+    "variants": ["phenomena", "phenomenal"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 92,
+    "word": "accommodation",
+    "meaning": "住处；膳宿",
+    "sentence": "We need to book _____ before the trip.",
+    "hint": "a开头，共13个字母，注意双c和双m",
+    "variants": ["accommodations", "accommodate", "accommodated"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 93,
+    "word": "professional",
+    "meaning": "专业的；职业的",
+    "sentence": "She wants to become a _____ basketball player.",
+    "hint": "p开头，共12个字母，profession的形容词形式",
+    "variants": ["professionally", "profession", "professions"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 94,
+    "word": "significance",
+    "meaning": "重要性；意义",
+    "sentence": "The teacher explained the _____ of this invention.",
+    "hint": "s开头，共12个字母，significant的名词形式",
+    "variants": ["significant", "significantly", "insignificant"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 95,
+    "word": "occasionally",
+    "meaning": "偶尔；间或",
+    "sentence": "I _____ go to the library on Saturday afternoons.",
+    "hint": "o开头，共12个字母，注意双c单s",
+    "variants": ["occasional", "occasion", "occasions"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 96,
+    "word": "conscience",
+    "meaning": "良心；良知",
+    "sentence": "His _____ would not allow him to cheat on the test.",
+    "hint": "c开头，共10个字母，注意与conscious区分",
+    "variants": ["consciences", "conscientious"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 97,
+    "word": "exaggerate",
+    "meaning": "夸张；夸大",
+    "sentence": "Don't _____! The fish you caught wasn't that big.",
+    "hint": "e开头，共10个字母，注意双g",
+    "variants": ["exaggerates", "exaggerated", "exaggerating", "exaggeration"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 98,
+    "word": "thoroughly",
+    "meaning": "彻底地；完全地",
+    "sentence": "Please read the instructions _____ before you start.",
+    "hint": "t开头，共10个字母，thorough的副词形式，注意-ough-",
+    "variants": ["thorough", "thoroughness"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 99,
+    "word": "perseverance",
+    "meaning": "毅力；坚持不懈",
+    "sentence": "Success requires patience and _____.",
+    "hint": "p开头，共12个字母，注意-sever-在中间",
+    "variants": ["persevere", "persevered", "persevering"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  },
+  {
+    "id": 100,
+    "word": "circumstance",
+    "meaning": "情况；环境",
+    "sentence": "Under no _____ should you give up your dreams.",
+    "hint": "c开头，共12个字母，注意-cum-在中间",
+    "variants": ["circumstances"],
+    "grade": "九年级下册",
+    "difficulty": 3
+  }
+]
